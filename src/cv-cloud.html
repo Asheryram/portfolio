@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cloud CV · Asher Yram Tetteh-Abotsi</title>
+<meta name="description" content="CV of Asher Yram Tetteh-Abotsi, cloud and DevOps engineer (AWS, Terraform, CI/CD).">
+<link rel="canonical" href="https://yramz.site/cv-cloud">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/cv.css">
+</head>
+<body>
+<div class="bar"><a href="/cloud">← Back to portfolio</a><div class="r"><a href="/cv">Full-stack CV</a><button onclick="window.print()">Save as PDF</button></div></div>
+<main class="page">
+  <h1>Asher Yram Tetteh-Abotsi</h1>
+  <div class="sub">Cloud &amp; DevOps Engineer · AWS · Terraform · CI/CD</div>
+  <div class="contact">
+    <span>Accra, Ghana</span>
+    <a href="tel:+233208171726">+233 20 817 1726</a>
+    <a href="tel:+233595024589">+233 59 502 4589</a>
+    <a href="https://www.linkedin.com/in/asher-tetteh-abotsi">linkedin.com/in/asher-tetteh-abotsi</a>
+    <a href="https://github.com/Asheryram">github.com/Asheryram</a>
+    <a href="https://yramz.site/cloud">yramz.site/cloud</a>
+  </div>
+
+  <h2>Summary</h2>
+  <p>Cloud and DevOps engineer, AWS Certified Cloud Practitioner. I provision AWS infrastructure as modular Terraform, build CI/CD pipelines with security gates, and set up the monitoring that keeps systems running, including a self-healing system using Amazon Bedrock and a cross-region disaster recovery setup. I also build and deploy full-stack applications (React, Node.js, NestJS) for paying clients, so I understand the platform from the developer's side too.</p>
+
+  <h2>Cloud experience</h2>
+  <div class="job">
+    <div class="jh"><b>Cloud Engineer (Contract)</b><span>Nov 2025 – Sep 2026</span></div>
+    <div class="org"><span>AmaliTech</span><span>Takoradi, Ghana</span></div>
+    <ul>
+      <li>Built a self-healing AWS system for a Flask microservice using Lambda, CloudWatch and Amazon Bedrock, automatically detecting anomalies and generating AI-driven root-cause reports without manual intervention.</li>
+      <li>Provisioned 55 AWS resources via modular Terraform (VPC, EC2, Lambda, EventBridge, SNS) with tfsec security scanning and GitHub Actions CI for fully reproducible infrastructure.</li>
+      <li>Deployed a multi-service application to both ECS Fargate and EKS to benchmark orchestrator cost and performance trade-offs, packaging Kubernetes workloads as Helm charts.</li>
+      <li>Engineered a secure software supply chain and disaster recovery lab with immutable artifacts (CodeArtifact, ECR image scanning) and cross-region RDS failover, achieving RTO of 30 minutes or less.</li>
+      <li>Conducted a FinOps cost audit on an inherited AWS account, automating zombie-asset detection and budget governance via Terraform.</li>
+      <li>Delivered Jenkins-based CI/CD pipelines with Docker and Terraform, integrating full observability (Prometheus, Grafana, Alertmanager, Jaeger) and security gates (GuardDuty, Trivy, SonarQube), cutting infrastructure cost 60% via automated instance scheduling.</li>
+      <li>Built an AI-assisted Terraform change reviewer (n8n plus Claude/OpenAI APIs) that auto-summarizes infrastructure diffs and flags security vulnerabilities on every pull request.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="jh"><b>AWS re/Start (Intern)</b><span>Sep 2025 – Nov 2025</span></div>
+    <div class="org"><span>AmaliTech</span><span>Kumasi, Ghana</span></div>
+    <ul><li>Training programme: configured EC2, S3, IAM, VPC, CloudFormation and RDS, and built relational databases on Amazon RDS.</li></ul>
+  </div>
+
+  <h2>Software engineering experience</h2>
+  <div class="job">
+    <div class="jh"><b>Full-Stack Engineer (Freelance Contract)</b><span>Aug 2026 – Present</span></div>
+    <div class="org"><span>JamesDataConsult · Data Bundle and Reseller Platform (production, live with real payments)</span><span>Remote</span></div>
+    <ul>
+      <li>Sole engineer: wrote the requirements, then designed, built and deployed the full system (React + TypeScript, NestJS, Prisma, PostgreSQL, Paystack) on Vercel and Render. <a href="https://app.jkbkdatahub.com">app.jkbkdatahub.com</a></li>
+      <li>Added reliability tooling for real money in flight: background sweeps that recover lost payment webhooks, stuck-order alerts, refunds and float-risk reporting.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="jh"><b>Frontend Engineer (Contract)</b><span>Oct 2025 – Mar 2026</span></div>
+    <div class="org"><span>Diaspora Connect · Social and Community Platform (production, live)</span><span>Remote, distributed team</span></div>
+    <ul><li>One of two main frontend contributors on the Next.js app against a GraphQL API: authentication, real-time chat (Socket.IO), feed and notifications.</li></ul>
+  </div>
+  <div class="job">
+    <div class="jh"><b>Frontend Developer (Intern)</b><span>Dec 2023 – Aug 2024</span></div>
+    <div class="org"><span>Ecentials · Pharmacy Management System (production)</span><span>Ghana</span></div>
+    <ul><li>React features, Cypress end-to-end tests and Sentry monitoring; reduced page load time by about 40% through code splitting.</li></ul>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="job">
+    <div class="jh"><b>Preview environments on one server · infra_template_multideployment</b><span>2026</span></div>
+    <ul><li>Every repo gets prod, staging, develop and a preview per pull request, each with its own URL: Traefik with wildcard TLS, services declared in one file, SSO-gated previews and zero-downtime deploys. <a href="https://github.com/Asheryram/infra_template_multideployment">GitHub</a></li></ul>
+  </div>
+  <div class="job">
+    <div class="jh"><b>Lorrainedell Events &amp; Catering Platform · Sole developer, client build</b><span>Apr 2026 – Aug 2026</span></div>
+    <ul><li>Deployed the full stack to AWS ECS Fargate using modular Terraform (VPC, ALB, Secrets Manager, CloudWatch), containerized with Docker and Nginx. NestJS API with an Anthropic Claude booking assistant and a React/Vite front end.</li></ul>
+  </div>
+  <div class="job">
+    <div class="jh"><b>Serverless Task Management System</b><span>2025</span></div>
+    <ul><li>React frontend, Node.js Lambdas, role-based access and email notifications, all provisioned with Terraform. <a href="https://github.com/Asheryram/Serverless_Task_Management_System">GitHub</a></li></ul>
+  </div>
+  <div class="job">
+    <div class="jh"><b>Amazon QuickSight Integration · MySQL, Amazon RDS</b><span>Dec 2024 – Jan 2025</span></div>
+    <ul><li>Deployed a MySQL database on RDS linked to Amazon QuickSight, with 5+ dashboards for real-time insights.</li></ul>
+  </div>
+
+  <h2>Education</h2>
+  <div class="job">
+    <div class="jh"><b>Kwame Nkrumah University of Science and Technology</b><span>Sep 2021 – Aug 2025</span></div>
+    <div class="org"><span>Bachelor of Science in Computer Science</span><span>Kumasi, Ghana</span></div>
+  </div>
+
+  <h2>Certifications</h2>
+  <p><b>AWS Certified Cloud Practitioner</b> · Credly<br><b>Artificial Intelligence Fundamentals</b> · Credly</p>
+
+  <h2>Technical skills</h2>
+  <div class="sk">
+    <b>Cloud &amp; infrastructure</b><span>AWS (EC2, S3, RDS, Lambda, IAM, VPC, ECS, EKS, CloudWatch, EventBridge, SNS, Bedrock), Terraform, Docker, Kubernetes, Helm, Ansible, Traefik</span>
+    <b>CI/CD &amp; security</b><span>Jenkins, GitHub Actions, tfsec, Trivy, SonarQube, GuardDuty, CodeArtifact, ECR image scanning</span>
+    <b>Monitoring</b><span>Prometheus, Grafana, Alertmanager, Jaeger, CloudWatch, Sentry</span>
+    <b>Languages &amp; scripting</b><span>Python, Bash, HCL, TypeScript/JavaScript, Java, C++, SQL, MongoDB</span>
+    <b>Frameworks &amp; tools</b><span>React, Next.js, Node.js, NestJS, Express, FastAPI, Kafka, Git, n8n, Anthropic/OpenAI APIs</span>
+  </div>
+</main>
+</body>
+</html>

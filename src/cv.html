@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV · Asher Yram Tetteh-Abotsi</title>
+<meta name="description" content="CV of Asher Yram Tetteh-Abotsi, full-stack JavaScript engineer (React, Node.js, TypeScript).">
+<link rel="canonical" href="https://yramz.site/cv">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/cv.css">
+</head>
+<body>
+<div class="bar"><a href="/fullstack">← Back to portfolio</a><div class="r"><a href="/cv-cloud">Cloud CV</a><button onclick="window.print()">Save as PDF</button></div></div>
+<main class="page">
+  <h1>Asher Yram Tetteh-Abotsi</h1>
+  <div class="sub">Full-Stack JavaScript Engineer · React · Node.js · TypeScript</div>
+  <div class="contact">
+    <span>Accra, Ghana</span>
+    <a href="tel:+233208171726">+233 20 817 1726</a>
+    <a href="tel:+233595024589">+233 59 502 4589</a>
+    <a href="https://www.linkedin.com/in/asher-tetteh-abotsi">linkedin.com/in/asher-tetteh-abotsi</a>
+    <a href="https://github.com/Asheryram">github.com/Asheryram</a>
+    <a href="https://yramz.site/fullstack">yramz.site/fullstack</a>
+  </div>
+
+  <h2>Summary</h2>
+  <p>Full-stack JavaScript engineer with about 3 years of React (since December 2023) and about 2.5 years of Node.js (Express since 2024, NestJS since 2025), split roughly evenly between front end and back end. Shipped React and Node.js applications to production for paying clients, including a live payments and reseller platform (Paystack, wallets, webhook reconciliation) and a social community platform built with a distributed team. A cloud background (AWS, Terraform, Docker, CI/CD) means the work gets deployed and run, not just written.</p>
+
+  <h2>Software engineering experience</h2>
+  <div class="job">
+    <div class="jh"><b>Full-Stack Engineer (Freelance Contract)</b><span>Aug 2026 – Present</span></div>
+    <div class="org"><span>JamesDataConsult · Data Bundle and Reseller Platform (production, live with real payments)</span><span>Remote</span></div>
+    <ul>
+      <li>Sole engineer: wrote the functional and non-functional requirements, then designed, built and deployed the full system. <a href="https://app.jkbkdatahub.com">app.jkbkdatahub.com</a></li>
+      <li>Built the React + TypeScript SPA: customer storefront, agent dashboard and admin console, with guest checkout, guest order tracking and agent sell links on custom domains.</li>
+      <li>Built the NestJS REST API (Clean Architecture, Prisma, PostgreSQL) with JWT auth, rate limiting and Swagger docs, integrating Paystack for payments and the DataHub GH supplier API for fulfilment.</li>
+      <li>Implemented money-critical logic: customer wallets, agent earnings, four-tier pricing with the margin split across the reseller chain at sale, all stored as integer pesewas to avoid rounding errors.</li>
+      <li>Added reliability tooling for real money in flight: background sweeps that recover lost payment webhooks, urgency-ranked stuck orders with admin alerts, refunds, withdrawals, and profit and float-risk reporting.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> React, TypeScript, Vite, Tailwind CSS, React Router, NestJS, Prisma, PostgreSQL, Paystack, Playwright, Vercel, Render</div>
+  </div>
+  <div class="job">
+    <div class="jh"><b>Frontend Engineer (Contract)</b><span>Oct 2025 – Mar 2026</span></div>
+    <div class="org"><span>Diaspora Connect · Social and Community Platform (production, live)</span><span>Remote, distributed team</span></div>
+    <ul>
+      <li>One of two main frontend contributors on the Next.js web app, working against a GraphQL API owned by a separate backend team.</li>
+      <li>Built authentication end to end: OAuth callback, token refresh, session persistence and protected routes, with a Zustand auth store.</li>
+      <li>Built the social features: news feed with lazy-loaded comments, rich-text posts with clickable @mentions, friends and connections, real-time chat (Socket.IO), notifications, and user profiles with avatar upload and image cropping.</li>
+      <li>Restructured the marketplace and checkout, standardised shared UI components, added skeleton loaders, and cut search request volume by about half.</li>
+      <li>Contributed to the React + Vite admin hub (TanStack Query, React Hook Form, Zod, Recharts).</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> Next.js, React, TypeScript, Apollo Client, GraphQL, Zustand, Tailwind CSS, Radix UI, Socket.IO, Playwright</div>
+  </div>
+  <div class="job">
+    <div class="jh"><b>Frontend Developer (Intern)</b><span>Dec 2023 – Aug 2024</span></div>
+    <div class="org"><span>Ecentials · Pharmacy Management System (production)</span><span>Ghana</span></div>
+    <ul>
+      <li>Built features in the React web app used by pharmacies: inventory, barcode and bulk barcode scanning for stock intake, drug search and selection, sales receipts and printable reports.</li>
+      <li>Managed authentication, cart and order state with Redux Toolkit and redux-persist; added CSV import and Recharts dashboards; wired Sentry for error monitoring.</li>
+      <li>Wrote Cypress end-to-end tests for core flows, and reduced page load time by about 40% through code splitting and lazy loading.</li>
+    </ul>
+    <div class="stack"><b>Stack:</b> React, JavaScript, Vite, Redux Toolkit, Tailwind CSS, Bootstrap, Recharts, Cypress, Vitest, Sentry, Vercel</div>
+  </div>
+
+  <h2>Cloud experience</h2>
+  <div class="job">
+    <div class="jh"><b>Cloud Engineer (Contract)</b><span>Nov 2025 – Sep 2026</span></div>
+    <div class="org"><span>AmaliTech</span><span>Takoradi, Ghana</span></div>
+    <ul>
+      <li>Provisioned AWS infrastructure as modular Terraform (about 55 resources: VPC, ECS Fargate, EKS, Lambda, RDS) with GitHub Actions and Jenkins CI/CD, tfsec, Trivy and SonarQube security gates.</li>
+      <li>Built a self-healing system for a Flask service (Lambda, CloudWatch, Amazon Bedrock) and an observability stack (Prometheus, Grafana, Jaeger); cut infrastructure cost about 60% through automated scheduling.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="jh"><b>AWS re/Start (Intern)</b><span>Sep 2025 – Nov 2025</span></div>
+    <div class="org"><span>AmaliTech</span><span>Kumasi, Ghana</span></div>
+    <ul><li>Training programme: configured EC2, S3, IAM, VPC and RDS, and built relational databases on Amazon RDS.</li></ul>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="job">
+    <div class="jh"><b>Lorrainedell Events &amp; Catering Platform · Sole developer, client build</b><span>Apr 2026 – Aug 2026</span></div>
+    <ul>
+      <li>Complete and pre-launch. React 18 + Vite public booking site and admin console: package browsing with live per-head pricing, online booking, Paystack deposits, booking tracking, and a dashboard with booking pipeline and revenue.</li>
+      <li>NestJS API with Supabase auth and PostgreSQL, enforcing role-based permissions that block privilege escalation (database trigger guarantees at least one owner), versioned content (draft, publish, locked) and an activity log.</li>
+      <li>AI booking assistant using the Anthropic Claude SDK, grounded strictly in the catalogue; generated PDF proposals (html2canvas, jsPDF); deployed with Terraform to AWS ECS Fargate.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="jh"><b>SchoolSync, School Management System · Team of 3, contributor</b><span>Mar 2026 – Apr 2026</span></div>
+    <ul>
+      <li>Microservices system (auth, users, schools, communication, notifications) in NestJS with Kafka, PostgreSQL (TypeORM) and Redis, orchestrated with Docker Compose.</li>
+      <li>Built the super-admin panel, the teacher, parent and student portals, the admissions API, and the first-login password reset flow.</li>
+    </ul>
+  </div>
+  <div class="job">
+    <div class="jh"><b>Earlier full-stack JavaScript work · Training and personal projects</b><span>2024 – 2025</span></div>
+    <ul><li>Smart Timetable (team project): React, Redux and Express/MongoDB REST API for university room and course scheduling, with a React Native client. Daily Spark: NestJS backend with Firebase, subscriptions and email-based password reset. Question Bank: Next.js and Express app.</li></ul>
+  </div>
+
+  <h2>Education</h2>
+  <div class="job">
+    <div class="jh"><b>Kwame Nkrumah University of Science and Technology</b><span>Sep 2021 – Aug 2025</span></div>
+    <div class="org"><span>Bachelor of Science in Computer Science</span><span>Kumasi, Ghana</span></div>
+  </div>
+
+  <h2>Certifications</h2>
+  <p><b>AWS Certified Cloud Practitioner</b> · Credly<br><b>Artificial Intelligence Fundamentals</b> · Credly</p>
+
+  <h2>Technical skills</h2>
+  <div class="sk">
+    <b>Front end</b><span>React, Next.js, TypeScript, JavaScript (ES6+), Redux Toolkit, Zustand, Apollo Client, TanStack Query, React Hook Form, Zod, Tailwind CSS, Radix UI, Vite</span>
+    <b>Back end</b><span>Node.js, NestJS, Express, REST, GraphQL, Prisma, TypeORM, PostgreSQL, MongoDB, Supabase, Redis, Kafka, Socket.IO</span>
+    <b>Payments &amp; integrations</b><span>Paystack, Stripe, Anthropic Claude and OpenAI APIs, Resend, Twilio</span>
+    <b>Testing &amp; delivery</b><span>Playwright, Cypress, Jest, Vitest, Git, GitHub Actions, Docker, Vercel, Render</span>
+    <b>Cloud</b><span>AWS (ECS Fargate, Lambda, RDS, S3, IAM, VPC, CloudWatch), Terraform</span>
+  </div>
+</main>
+</body>
+</html>

@@ -95,14 +95,18 @@
             <div class="cap">// all provisioned with Terraform</div>
           </div>
         </article>
-        <article class="proj rv">
-          <div class="tagrow"><span class="tag">Platform</span><span class="tag">Open source</span></div>
-          <h3>Preview environments</h3>
-          <p>Amplify-style environments on a single server: every repo gets prod, staging, develop and a preview per pull request.</p>
-          <ul><li>Each environment gets its own URL, with wildcard TLS</li><li>SSO-gated previews and zero-downtime deploys</li><li>Safe on a server already running other apps</li></ul>
-          <div class="flow"><span>Traefik</span><i>·</i><span>Docker</span><i>·</i><span>GitHub Actions</span></div>
-          <div class="plinks"><a href="https://github.com/Asheryram/infra_template_multideployment" target="_blank" rel="noopener">View on GitHub ↗</a></div>
+        <article class="proj big rv">
+          <div class="col">
+            <div class="tagrow"><span class="tag live">Live</span><span class="tag">Own product</span><span class="tag">2026</span></div>
+            <h3>Shiplet</h3>
+            <p>Every pull request becomes a running app. Shiplet gives any repo Vercel-style environments on your own server: prod, staging and a preview per pull request, each with its own URL.</p>
+            <ul><li>One file per repo declares its services; databases are created on demand, and previews get a copy cloned from a sanitised seed</li><li>Next.js control plane on Vercel + Neon talks to an agent on each server; organizations, roles and an audit log, signed in with GitHub</li><li>Traefik with wildcard TLS, and safe on a server already running other apps: it never touches what it didn't create</li></ul>
+            <div class="flow"><span>Next.js</span><i>·</i><span>Neon</span><i>·</i><span>Docker</span><i>·</i><span>Traefik</span><i>·</i><span>GitHub Actions</span></div>
+            <div class="plinks"><a href="https://shiplet.yramz.site" target="_blank" rel="noopener">Visit live site ↗</a><a href="https://github.com/Asheryram/infra_template_multideployment" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+          <a class="shot" href="https://shiplet.yramz.site" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>shiplet.yramz.site</span></div><img src="/img/shiplet.webp" alt="Shiplet dashboard: one project's production and pull-request preview environments, each with its own URL" width="1600" height="1000" loading="lazy"></a>
         </article>
+        
         <article class="proj rv">
           <div class="tagrow"><span class="tag">CI/CD</span><span class="tag">Observability</span></div>
           <h3>Pipeline with full observability</h3>
@@ -118,7 +122,7 @@
           <ul><li>Immutable artifacts in CodeArtifact, with ECR image scanning</li><li>Cross-region RDS failover, recovering in 30 minutes or less</li></ul>
           <div class="flow"><span>CodeArtifact</span><i>·</i><span>ECR</span><i>·</i><span>RDS</span></div>
         </article>
-        <article class="proj rv">
+        <article class="proj wide rv">
           <div class="tagrow"><span class="tag">Containers</span><span class="tag">AmaliTech</span></div>
           <h3>ECS Fargate vs EKS</h3>
           <p>The same multi-service app deployed to both orchestrators to compare cost and performance.</p>

@@ -70,6 +70,7 @@ h2 em{font-style:italic;color:var(--acc)}
 .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
 .proj{grid-column:span 3;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:16px;position:relative;overflow:hidden;transition:border-color .25s,transform .25s}
 .proj:hover{border-color:color-mix(in srgb,var(--acc) 55%,var(--line));transform:translateY(-3px)}
+.proj.wide{grid-column:span 6}
 .proj.big{grid-column:span 6;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;padding:36px}
 .tagrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .tag{font:500 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:6px 9px;border-radius:6px;border:1px solid var(--line);color:var(--mute)}
@@ -181,7 +182,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
   .navr .btn{padding:10px 14px}
   .navr .btn .long{display:none}
   .grid{grid-template-columns:1fr}
-  .proj,.proj.big{grid-column:auto;padding:22px}
+  .proj,.proj.big,.proj.wide{grid-column:auto;padding:22px}
   .proj.big h3{font-size:36px}
   .prow{grid-template-columns:1fr;gap:6px;padding:20px 0}
   .prow:hover{padding-left:0;padding-right:0;background:none}
@@ -198,3 +199,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
   .role h3{font-size:36px}
 }
 @media (max-width:440px){#theme{display:none}.switch a{padding:7px 8px}}
+.shot{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg2);display:block;text-decoration:none}
+.shot .bar{display:flex;gap:6px;align-items:center;padding:9px 12px;border-bottom:1px solid var(--line);font:11px/1 var(--mono);color:var(--dim)}
+.shot .bar i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.shot .bar span{margin-left:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.proj.big .shot{align-self:center}

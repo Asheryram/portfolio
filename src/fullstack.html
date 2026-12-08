@@ -96,6 +96,23 @@
           </div>
         </article>
         <article class="proj rv">
+          <a class="shot" href="https://sage.yramz.site" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>sage.yramz.site</span></div><img src="/img/sage-apply.webp" alt="Sage Apply overview: emails sent per day, reply rate, funnel and recent pipeline activity (demo data)" width="1600" height="1000" loading="lazy"></a>
+          <div class="tagrow"><span class="tag trk">Full-stack</span><span class="tag live">Live · invite-only</span><span class="tag">Own product</span></div>
+          <h3>Sage Apply</h3>
+          <p>A job-application pipeline that finds companies, emails each one a tailored application, and tracks every reply. I run my own search on it, and invite others to run theirs.</p>
+          <ul><li>Scheduled GitHub Actions find companies and hiring emails, match each to a role, and send from the user's own Gmail</li><li>Private workspace per user, with their API keys encrypted at rest</li><li>Follow-ups, referrals and outcomes in one dashboard, with 170+ tests</li></ul>
+          <div class="plinks"><a href="https://sage.yramz.site" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/Asheryram/mime" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+        <article class="proj rv">
+          <a class="shot" href="https://client.yramz.site" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>client.yramz.site</span></div><img src="/img/client-portal.webp" alt="Client billing portal overview: amount outstanding, net position and recent invoices (demo data)" width="1600" height="1000" loading="lazy"></a>
+          <div class="tagrow"><span class="tag trk">Full-stack</span><span class="tag live">Live · real payments</span><span class="tag">Used with my clients</span></div>
+          <h3>Client billing portal</h3>
+          <p>How my clients pay me. I create an invoice, send a link, the client pays through Paystack, and it's marked paid on its own.</p>
+          <ul><li>Paystack checkout and webhooks; card details never touch the app</li><li>Clients, projects, part payments, refunds and subscriptions, with reports on what's owed and overdue</li><li>Two-factor sign-in, team roles and an audit log of every change</li></ul>
+          <div class="flow"><span>Express</span><i>·</i><span>Turso</span><i>·</i><span>Paystack</span><i>·</i><span>Vercel</span></div>
+          <div class="plinks"><a href="https://client.yramz.site" target="_blank" rel="noopener">Live ↗</a></div>
+        </article>
+        <article class="proj rv">
           <div class="tagrow"><span class="tag live">Live</span><span class="tag">Frontend · distributed team</span></div>
           <h3>Diaspora Connect</h3>
           <p>A social and community platform. I was one of two main frontend contributors on the Next.js app.</p>
@@ -135,7 +152,7 @@
       </div>
       <div class="plat">
         <a class="prow rv" href="https://github.com/Asheryram/DOM14-AI-for-DevOps" target="_blank" rel="noopener"><span class="n">01</span><h3>Self-healing on AWS</h3><p>Detects anomalies in a running service, has Amazon Bedrock write the root-cause report, and triggers remediation. Chaos-tested.</p><span class="go">Lambda · Bedrock ↗</span></a>
-        <a class="prow rv" href="https://github.com/Asheryram/infra_template_multideployment" target="_blank" rel="noopener"><span class="n">02</span><h3>Preview environments</h3><p>Prod, staging and a preview per pull request on one server, each with its own URL, wildcard TLS and zero-downtime deploys.</p><span class="go">Traefik · Docker ↗</span></a>
+        <a class="prow rv" href="https://shiplet.yramz.site" target="_blank" rel="noopener"><span class="n">02</span><h3>Shiplet</h3><p>Every pull request becomes a running app: prod, staging and a preview per PR on your own server, run from a Next.js control plane.</p><span class="go">Next.js · Traefik ↗</span></a>
         <a class="prow rv" href="https://github.com/Asheryram/Project_Complete_CICD_Pipeline_Jenkins_With_Monitoring" target="_blank" rel="noopener"><span class="n">03</span><h3>CI/CD with observability</h3><p>Jenkins to AWS with Terraform, Prometheus and Grafana, security gates, and schedules that stop idle instances.</p><span class="go">Jenkins · Grafana ↗</span></a>
         <a class="prow rv" href="https://github.com/Asheryram/tf-change-analyzer" target="_blank" rel="noopener"><span class="n">04</span><h3>Terraform change reviewer</h3><p>An AI workflow that reviews every infrastructure change, flags security issues and emails reviewers a plain-English report.</p><span class="go">n8n · Claude ↗</span></a>
         <a class="prow rv" href="https://github.com/Asheryram/Serverless_Task_Management_System" target="_blank" rel="noopener"><span class="n">05</span><h3>Serverless task manager</h3><p>React frontend, Node.js Lambdas, role-based access and email notifications, provisioned end to end with Terraform.</p><span class="go">Lambda · Terraform ↗</span></a>

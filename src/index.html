@@ -108,9 +108,20 @@
     <div class="wrap">
       <div class="sh rv">
         <div><div class="kicker">Highlights</div><h2>The best of <em>both</em></h2></div>
-        <p>A few projects that show the range, from a live payments platform to infrastructure that repairs itself.</p>
+        <p>Things I've built and run: a deployment platform, live payment systems, and infrastructure that repairs itself.</p>
       </div>
       <div class="grid">
+        <article class="proj big rv">
+          <div class="col">
+            <div class="tagrow"><span class="tag trk">Cloud + full-stack</span><span class="tag live">Live</span><span class="tag">Own product</span><span class="tag">2026</span></div>
+            <h3>Shiplet</h3>
+            <p>Every pull request becomes a running app. Shiplet gives any repo Vercel-style environments on your own server: prod, staging and a preview per pull request, each with its own URL.</p>
+            <ul><li>One file per repo declares its services; databases are created on demand, and previews get a copy cloned from a sanitised seed</li><li>Next.js control plane on Vercel + Neon talks to an agent on each server; organizations, roles and an audit log, signed in with GitHub</li><li>Traefik with wildcard TLS, and safe on a server already running other apps: it never touches what it didn't create</li></ul>
+            <div class="flow"><span>Next.js</span><i>·</i><span>Neon</span><i>·</i><span>Docker</span><i>·</i><span>Traefik</span><i>·</i><span>GitHub Actions</span></div>
+            <div class="plinks"><a href="https://shiplet.yramz.site" target="_blank" rel="noopener">Visit live site ↗</a><a href="https://github.com/Asheryram/infra_template_multideployment" target="_blank" rel="noopener">GitHub ↗</a></div>
+          </div>
+          <a class="shot" href="https://shiplet.yramz.site" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>shiplet.yramz.site</span></div><img src="/img/shiplet.webp" alt="Shiplet dashboard: one project's production and pull-request preview environments, each with its own URL" width="1600" height="1000" loading="lazy"></a>
+        </article>
         <article class="proj big rv">
           <div class="col">
             <div class="tagrow"><span class="tag trk">Full-stack</span><span class="tag live">Live · real payments</span><span class="tag">Sole engineer</span><span class="tag">2026</span></div>
@@ -123,6 +134,23 @@
             <svg viewBox="0 0 340 250" role="img" aria-label="Architecture: React storefront calls a NestJS API backed by PostgreSQL via Prisma, with Paystack payments, and a background job recovering webhooks"><rect x="10" y="14" width="140" height="46" rx="8"/><text x="22" y="34">React + TS SPA</text><text class="sub" x="22" y="49">store · agents · admin</text><rect x="190" y="14" width="140" height="46" rx="8"/><text x="202" y="34">Paystack</text><text class="sub" x="202" y="49">payments · webhooks</text><rect class="hl" x="95" y="102" width="150" height="46" rx="8"/><text x="107" y="122">NestJS API</text><text class="sub" x="107" y="137">JWT · Prisma · Swagger</text><rect x="10" y="190" width="140" height="46" rx="8"/><text x="22" y="210">PostgreSQL</text><text class="sub" x="22" y="225">Prisma · pesewas</text><rect x="190" y="190" width="140" height="46" rx="8"/><text x="202" y="210">Webhook sweeper</text><text class="sub" x="202" y="225">recovers lost events</text><path class="flowline" d="M80 60 V80 H150 V102"/><path class="flowline" d="M260 60 V80 H200 V102"/><path d="M140 148 V170 H80 V190"/><path d="M200 148 V170 H260 V190"/></svg>
             <div class="cap">// deployed on Vercel + Render</div>
           </div>
+        </article>
+        <article class="proj rv">
+          <a class="shot" href="https://sage.yramz.site" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>sage.yramz.site</span></div><img src="/img/sage-apply.webp" alt="Sage Apply overview: emails sent per day, reply rate, funnel and recent pipeline activity (demo data)" width="1600" height="1000" loading="lazy"></a>
+          <div class="tagrow"><span class="tag trk">Full-stack</span><span class="tag live">Live · invite-only</span><span class="tag">Own product</span></div>
+          <h3>Sage Apply</h3>
+          <p>A job-application pipeline that finds companies, emails each one a tailored application, and tracks every reply. I run my own search on it, and invite others to run theirs.</p>
+          <ul><li>Scheduled GitHub Actions find companies and hiring emails, match each to a role, and send from the user's own Gmail</li><li>Private workspace per user, with their API keys encrypted at rest</li><li>Follow-ups, referrals and outcomes in one dashboard, with 170+ tests</li></ul>
+          <div class="plinks"><a href="https://sage.yramz.site" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/Asheryram/mime" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+        <article class="proj rv">
+          <a class="shot" href="https://client.yramz.site" target="_blank" rel="noopener"><div class="bar"><i></i><i></i><i></i><span>client.yramz.site</span></div><img src="/img/client-portal.webp" alt="Client billing portal overview: amount outstanding, net position and recent invoices (demo data)" width="1600" height="1000" loading="lazy"></a>
+          <div class="tagrow"><span class="tag trk">Full-stack</span><span class="tag live">Live · real payments</span><span class="tag">Used with my clients</span></div>
+          <h3>Client billing portal</h3>
+          <p>How my clients pay me. I create an invoice, send a link, the client pays through Paystack, and it's marked paid on its own.</p>
+          <ul><li>Paystack checkout and webhooks; card details never touch the app</li><li>Clients, projects, part payments, refunds and subscriptions, with reports on what's owed and overdue</li><li>Two-factor sign-in, team roles and an audit log of every change</li></ul>
+          <div class="flow"><span>Express</span><i>·</i><span>Turso</span><i>·</i><span>Paystack</span><i>·</i><span>Vercel</span></div>
+          <div class="plinks"><a href="https://client.yramz.site" target="_blank" rel="noopener">Live ↗</a></div>
         </article>
         <article class="proj rv">
           <div class="tagrow"><span class="tag trk">Cloud</span><span class="tag live">AI for DevOps</span><span class="tag">AWS</span><span class="tag">Terraform</span></div>
